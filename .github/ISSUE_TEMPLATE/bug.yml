@@ -1,0 +1,85 @@
+name: Bug report
+description: Something is broken, looks wrong or runs badly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the game showed you a **Report** button, use it: it fills in everything below the first two questions.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Screenshots help a lot. Drag them in here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I see it too?
+      description: What you did before it happened. If the terrain looks wrong, add the world seed and your coordinates.
+  - type: input
+    id: meridian
+    attributes:
+      label: Meridian version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      placeholder: 1.21.1
+    validations:
+      required: true
+  - type: input
+    id: loader
+    attributes:
+      label: Mod loader and its version
+      placeholder: NeoForge 21.1.265
+    validations:
+      required: true
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics card and driver
+      description: Press F3 in the game, it's on the right side.
+      placeholder: NVIDIA GeForce RTX 4070, 591.44
+  - type: input
+    id: api
+    attributes:
+      label: Graphics API
+      description: OpenGL, unless you changed it in Video Settings on Minecraft 26.2 or newer.
+      placeholder: OpenGL or Vulkan
+  - type: input
+    id: system
+    attributes:
+      label: System and Java
+      placeholder: Windows 11, Java 21
+  - type: textarea
+    id: settings
+    attributes:
+      label: Meridian settings
+      description: The ones you changed, like distance, detail, or generating on the graphics card.
+  - type: input
+    id: shaders
+    attributes:
+      label: Shader pack
+      description: Name and version, if you use one.
+  - type: textarea
+    id: error
+    attributes:
+      label: Error
+      description: Leave this empty if there was no error message.
+      render: text
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods
+      description: The mods you have installed.
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Drag `latest.log` from your `logs` folder in here. After a crash, add the crash report too.
