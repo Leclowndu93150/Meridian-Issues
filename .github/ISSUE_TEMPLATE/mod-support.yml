@@ -1,0 +1,23 @@
+name: Mod support
+description: A biome, terrain or structure mod looks wrong in the distance
+labels: ["enhancement"]
+body:
+  - type: input
+    id: mod
+    attributes:
+      label: Mod name and link
+      placeholder: Terralith, https://modrinth.com/datapack/terralith
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Minecraft version and mod loader
+      placeholder: 1.21.1 NeoForge
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What looks wrong in the distance?
+      description: A screenshot of the real chunks next to the distant terrain is best.
